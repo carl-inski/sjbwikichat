@@ -1,0 +1,26 @@
+# Getestet mit Python 3.11
+# --- Telegram ---
+python-telegram-bot[rate-limiter]>=21.9,<23
+
+# --- LLM / Agent (OpenRouter via OpenAI-kompatible API) ---
+langchain-openai>=1.0,<2
+langchain-core>=1.0,<2
+langgraph>=1.0,<2
+
+# --- MCP-Anbindung (MediaWiki-MCP-Server) ---
+langchain-mcp-adapters>=0.3,<1
+mcp>=1.9
+
+# --- Wiki-/Datei-Zugriff ---
+httpx>=0.27
+
+# --- Dateiinhalte auslesen ---
+pypdf>=5.1
+python-docx>=1.1
+openpyxl>=3.1
+beautifulsoup4>=4.12
+striprtf>=0.0.28
+
+# --- Konfiguration ---
+python-dotenv>=1.0
+pydantic>=2.9
